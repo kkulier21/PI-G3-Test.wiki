@@ -44,7 +44,7 @@ Problemska domena koja može ograničiti razvoj samog softverskog rješenja:
 * Ako se pojavi nova verzija API-ja na kojem ovaj softver ovisi, moguće je da će biti potrebno izvršiti promjene kako bi se održala funkcionalnost softvera.
 
 ## Ostalo
-Smatram bitnima performanse sustava jer potrebno je osigurati da softversko rješenje bude sposobno obrađivati veliku količinu podataka.
+Bitne su performanse sustava jer potrebno je osigurati da softversko rješenje bude sposobno obrađivati veliku količinu podataka.
 
 
 
