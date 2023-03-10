@@ -3,7 +3,7 @@
 Identifikator|  FR-01 |
 -------------|--------|
 Zahtjev | Sustav će omogućiti registraciju novih korisnika putem forme za registraciju koja će uključivati unos imena, prezimena, korisničkog imena, lozinke, e-mail adrese te datuma rođenja. Korisničko ime mora biti jedinstveno|
-Obrazloženje | Registracija korisnika je ključna funkcija softverskog rješenja jer korisnik bez registracije neće moći pristupiti funkcijama koje su mu dostupne samo registriranom korisniku|
+Obrazloženje | Registracija korisnika je ključna funkcija softverskog rješenja jer korisnik bez registracije neće moći pristupiti funkcijama koje su dostupne samo registriranom korisniku|
 Način provjere | Provjera ispravnosti unesenih podataka prilikom registracije, provjera jedinstvenosti korisničkog imena|
 Prioritet | 1|
 Izvor/Porijeklo | Korisnički zahtjev|
